@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;    
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card{
+    /* height: 300px; */
+    background-color: rgb(255, 255, 255);
+    color: rgb(59, 56, 56);
+    position: relative;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+img{
+    height: 200px;
+    width: 160px;
+    object-fit: cover ;
+    
+    border-radius: 10px 10px 0 0;
+}
+
+h2{
+    font-size: 20px;
+    text-align: center;
+    margin: 10px;
+}
+
+i{
+    
+    position: absolute;
+    font-size: 60px;
+    opacity: 0;
+    top: 40%;
+    left: 50%;
+    background: linear-gradient(to right, #ef4444, #be185d);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    transform: translate(-50%,-50%) scale(0) rotate(-110deg);
+    transition: all cubic-bezier(.51,2.61,.03,.24) 0.7s;
+}
